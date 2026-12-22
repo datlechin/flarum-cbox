@@ -1,5 +1,7 @@
 # Cbox
 
+This extension is abandoned and will not be updated for Flarum 2.x.
+
 ![License](https://img.shields.io/badge/license-MIT-blue.svg) [![Latest Stable Version](https://img.shields.io/packagist/v/datlechin/flarum-cbox.svg)](https://packagist.org/packages/datlechin/flarum-cbox) [![Total Downloads](https://img.shields.io/packagist/dt/datlechin/flarum-cbox.svg)](https://packagist.org/packages/datlechin/flarum-cbox)
 
 A [Flarum](http://flarum.org) extension to integrate Cbox with Flarum.
